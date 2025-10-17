@@ -1,25 +1,19 @@
-import logo from './logo.svg';
-import './App.css';
+import Header from "./components/Header/Header.js"
+import LeaderBoard from "./components/LeaderBoard/LeaderBoard.js"
+import {GlobalStyle,MainContainer,Title,Description} from "./styledComponents.js"
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+const App=()=>{
+  return(
+    <>
+      <GlobalStyle/>
+      <MainContainer>
+        <Header/>
+        <Title>Think &lt;Code&gt; Innovate</Title>
+        <Description>Make it work, Make it right, Make it fast</Description>
+        <LeaderBoard/>
+      </MainContainer>
+    </>
+  )
 }
 
-export default App;
+export default App
